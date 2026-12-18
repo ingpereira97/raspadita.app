@@ -1,0 +1,9 @@
+.game-list-tools{display:flex;align-items:center;gap:8px}
+.game-list-tools input{width:min(250px,32vw);padding:9px 11px;border:1px solid #343d32;border-radius:8px;background:#111610;color:var(--white);font:11px 'DM Sans',sans-serif;outline:none}
+.game-list-tools input:focus{border-color:var(--green2)}
+.game-list-tools input::placeholder{color:#778173}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;color:var(--muted);font-size:10px}
+.pager>div{display:flex;align-items:center;gap:9px}
+.pager b{color:#c8d0c1;font-size:10px;font-weight:600;white-space:nowrap}
+.pager button:disabled{opacity:.4;cursor:default}
+@media(max-width:650px){.game-list-tools{width:100%;justify-content:flex-end}.game-list-tools input{width:100%;min-width:0}.card-head:has(.game-list-tools){flex-wrap:wrap}.pager{flex-wrap:wrap;font-size:9px}.pager>div{gap:6px}.pager button{padding:7px 8px;font-size:9px}}
